@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 const articles = [
   {
     "category": "總經理筆記",
+    "title": "BIM 導入之後，工地上有什麼不一樣？",
+    "excerpt": "這一篇，我想把問題往前推一步。假設電腦跑得動，模型也順利交付了，工地上有什麼不一樣？",
+    "href": "/insights/bim-on-the-construction-site",
+    "date": "2026.12.13"
+  },
+  {
+    "category": "總經理筆記",
     "title": "BIM 的困境：為什麼營造業的數位轉型如此困難？",
     "excerpt": "從資訊完整性到工序優先，重新思考 BIM 如何真正進入施工現場。",
     "href": "/insights/bim-workflow-first",
