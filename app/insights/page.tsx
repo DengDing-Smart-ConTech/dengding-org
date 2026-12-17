@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 const articles = [
   {
     "category": "總經理筆記",
+    "title": "BIM 的減法",
+    "excerpt": "在急著導入昂貴的資源之前（比如現在各種型態的 AI），有沒有可能先用最 low 的方式，把問題解決？",
+    "href": "/insights/bim-by-subtraction",
+    "date": "2026.12.18"
+  },
+  {
+    "category": "總經理筆記",
     "title": "BIM 導入之後，工地上有什麼不一樣？",
     "excerpt": "這一篇，我想把問題往前推一步。假設電腦跑得動，模型也順利交付了，工地上有什麼不一樣？",
     "href": "/insights/bim-on-the-construction-site",
