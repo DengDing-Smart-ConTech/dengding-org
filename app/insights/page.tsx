@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 const articles = [
   {
     "category": "總經理筆記",
+    "title": "鋁模有了，BIM 也有了，為什麼工地還是用木模？",
+    "excerpt": "材料到了，卻找不到人做。師傅願意來做第一場，做完之後，他還想不想來做第二場？",
+    "href": "/insights/why-jobsites-still-use-timber-formwork",
+    "date": "2026.12.21"
+  },
+  {
+    "category": "總經理筆記",
     "title": "BIM 的減法",
     "excerpt": "在急著導入昂貴的資源之前（比如現在各種型態的 AI），有沒有可能先用最 low 的方式，把問題解決？",
     "href": "/insights/bim-by-subtraction",
