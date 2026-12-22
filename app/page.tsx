@@ -1,5 +1,6 @@
 "use client";
 import Navbar from "./components/Navbar";
+import InlineFilm from "./components/InlineFilm";
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -9,7 +10,6 @@ import {
   Cpu,
   Recycle,
   Layers3,
-  ShieldCheck,
   Mail,
   MapPin,
   Users,
@@ -90,76 +90,52 @@ export default function DengDingHomepage() {
       <Navbar />
 
       <main className="relative z-10">
-        <section className="mx-auto max-w-7xl px-6 pt-24 pb-20 grid lg:grid-cols-2 gap-14 items-center">
+        <section className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-y-5 px-5 pt-7 pb-12 sm:px-6 lg:grid-cols-[43fr_53fr] lg:gap-x-12 lg:py-20">
           <motion.div
+            className="lg:col-start-1 lg:row-start-1 lg:self-end"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#fbec96]/30 bg-[#fbec96]/10 px-4 py-2 text-sm text-[#fbec96] mb-6">
-              <ShieldCheck size={16} /> Smart Formwork System
+            <div className="mb-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#efd28b] lg:mb-5 lg:text-sm">
+              Smart Formwork System
             </div>
 
-            <h1 className="text-5xl lg:text-7xl font-semibold leading-tight tracking-tight">
+            <h1 className="text-[clamp(1.625rem,8.7vw,3rem)] lg:text-[clamp(2.625rem,4vw,3.375rem)] font-semibold leading-tight tracking-tight">
               用科技，<br />
               重新定義模板產業。
             </h1>
+          </motion.div>
 
-            <p className="mt-6 text-lg text-white/70 leading-8 max-w-xl">
-              以 Smart Formwork System（SFS）解決缺工、廢棄物與低數位化三大挑戰，
-              將傳統模板工程轉化為可數據化、可標準化、可複製的智慧施工流程。
+          <div className="min-w-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+            <InlineFilm
+              src="/videos/dd-film-20261222-v014.mp4"
+              poster="/videos/dd-film-20261222-v014.jpg"
+              label="播放《對位》"
+              duration="00:28"
+            />
+          </div>
+
+          <div className="lg:col-start-1 lg:row-start-2 lg:self-start">
+            <p className="max-w-xl text-[0.9375rem] leading-7 text-white/80 sm:text-base sm:leading-8 lg:text-lg">
+              從 BIM 配模到現場組裝，讓施工團隊在進場前就看懂每一片模板的位置與安裝順序。
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-5 flex flex-wrap gap-2.5 text-sm sm:gap-4 sm:text-base lg:mt-8">
               <Link
                 href="/sfs"
-                className="rounded-2xl bg-gradient-to-r from-[#cda734] to-[#fbec96] px-6 py-3 text-[#15353d] font-semibold flex items-center gap-2 shadow-xl shadow-[#cda734]/10"
+                className="rounded-xl bg-gradient-to-r from-[#cda734] to-[#fbec96] px-3 py-3 text-[#15353d] font-semibold flex items-center gap-2 shadow-xl shadow-[#cda734]/10 sm:px-5"
               >
                 了解 SFS 系統 <ArrowRight size={18} />
               </Link>
               <Link
                 href="/contact"
-                className="rounded-2xl border border-white/20 px-6 py-3 text-white/90 hover:border-[#fbec96]/60 transition"
+                className="rounded-xl border border-white/40 px-3 py-3 text-white/90 hover:border-[#fbec96]/60 transition sm:px-5"
               >
                 工程合作洽詢
               </Link>
             </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.1 }}
-            className="relative"
-          >
-            <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-4 shadow-2xl backdrop-blur-xl">
-              <div className="relative overflow-hidden rounded-[1.5rem] aspect-[4/3]">
-                <img
-                  src="/SFS001.jpg"
-                  alt="DengDing Smart Formwork System"
-                  className="w-full h-full object-cover"
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/15 to-transparent" />
-
-                <div className="absolute top-8 left-8">
-                  <div className="text-[#d8b15a] text-sm tracking-widest uppercase">
-                    DengDing Smart ConTech
-                  </div>
-
-                  <div className="text-[#f3cf6d] text-7xl font-bold leading-none mt-2">
-                    SFS
-                  </div>
-
-                  <div className="text-white text-xl font-medium mt-2">
-                    Smart Formwork System
-                  </div>
-
-                  <div className="w-40 h-[2px] bg-[#d8b15a] mt-4" />
-                </div>
-              </div>
-            </div>
-          </motion.div>
+          </div>
         </section>
 
         <section className="mx-auto max-w-7xl px-6 py-16">
