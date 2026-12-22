@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "BIM 的減法";
 const description = "在急著導入昂貴的資源之前（比如現在各種型態的 AI），有沒有可能先用最 low 的方式，把問題解決？";
@@ -28,12 +27,11 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
         <article className="mx-auto max-w-4xl px-6 py-20 lg:py-24">
           <Link href="/insights" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]">
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
           <header className="mt-10 border-b border-white/10 pb-10">
             <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -86,6 +84,7 @@ export default function ArticlePage() {
               但做法上，要徹底翻轉。</p>
             <p>特別是在 2026 年第四季，這個 AI 全面爆發的時刻。</p>
           </div>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

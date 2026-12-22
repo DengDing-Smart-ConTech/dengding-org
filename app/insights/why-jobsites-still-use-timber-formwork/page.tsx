@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "鋁模有了，BIM 也有了，為什麼工地還是用木模？";
 const description = "材料到了，卻找不到人做。師傅願意來做第一場，做完之後，他還想不想來做第二場？";
@@ -28,12 +27,11 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
         <article className="mx-auto max-w-4xl px-6 py-20 lg:py-24">
           <Link href="/insights" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]">
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
           <header className="mt-10 border-b border-white/10 pb-10">
             <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -59,6 +57,7 @@ export default function ArticlePage() {
             <p>所以，登鼎在想提高模板工效時，得把自己放回每個人的位置。業主臨時要改，現場接不接得住？工地主任導入這套工具，每天能少操哪一份心？師傅願意來做第一場，做完之後，他還想不想來做第二場？</p>
             <p>這些問題，每個參與的人都有自己的答案。怎麼讓大家都有理由往前走一步，才是登鼎要解的課題。</p>
           </div>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "BIM 導入之後，工地上有什麼不一樣？";
 const description = "這一篇，我想把問題往前推一步。假設電腦跑得動，模型也順利交付了，工地上有什麼不一樣？";
@@ -28,12 +27,11 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
         <article className="mx-auto max-w-4xl px-6 py-20 lg:py-24">
           <Link href="/insights" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]">
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
           <header className="mt-10 border-b border-white/10 pb-10">
             <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -79,6 +77,7 @@ export default function ArticlePage() {
             <p>當然沒有！</p>
             <p>那怎麼作才會有，我們下期探討。</p>
           </div>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

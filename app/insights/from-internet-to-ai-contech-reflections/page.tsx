@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "一個ConTech創辦人的思考";
 const description = "走過網路泡沫，再看 AI 浪潮。從營造現場到課堂，思考工具之外，人腦與經驗真正能帶來的價值。";
@@ -28,7 +27,6 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
 
       <main>
         <script
@@ -41,7 +39,7 @@ export default function ArticlePage() {
             href="/insights"
             className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]"
           >
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
 
           <header className="mt-10 border-b border-white/10 pb-10">
@@ -91,6 +89,7 @@ export default function ArticlePage() {
             <p>寫到這裡，似乎還沒真正談到 AI 在 ConTech 的應用。</p>
             <p>下一期，來聊聊工地裡那些「看起來數位、其實沒變」的流程，以及 AI 真正切得進去的地方。</p>
           </div>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

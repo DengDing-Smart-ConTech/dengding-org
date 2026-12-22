@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 export const metadata: Metadata = {
   title: "系統模板在國外早已成熟，為什麼到了台灣卻難以落地？ | 登鼎洞察",
@@ -34,7 +33,6 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
 
       <main>
         <script
@@ -47,7 +45,7 @@ export default function ArticlePage() {
             href="/insights"
             className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]"
           >
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
 
           <header className="mt-10 border-b border-white/10 pb-10">
@@ -145,6 +143,7 @@ export default function ArticlePage() {
               </Link>
             </div>
           </section>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

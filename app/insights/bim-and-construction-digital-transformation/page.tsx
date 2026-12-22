@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "一個 ConTech 創辦人的思考（二）：營造業的數位化，為什麼這麼難？";
 const description = "從多、快、好、省談營造業的競爭力：BIM 推動多年，為什麼資訊仍然破碎？真正的數位轉型如何落地？";
@@ -28,12 +27,11 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
         <article className="mx-auto max-w-4xl px-6 py-20 lg:py-24">
           <Link href="/insights" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]">
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
           <header className="mt-10 border-b border-white/10 pb-10">
             <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -127,6 +125,7 @@ export default function ArticlePage() {
             <p>這才是 BIM 最初的理想，也是 ConTech 應該努力的方向。</p>
             <p>也是登鼎智慧工程成立的初衷。</p>
           </div>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

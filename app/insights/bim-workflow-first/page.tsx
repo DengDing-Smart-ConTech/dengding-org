@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "BIM 的困境：為什麼營造業的數位轉型如此困難？";
 const description = "從資訊完整性到工序優先，重新思考 BIM 如何真正進入施工現場。";
@@ -28,12 +27,11 @@ const articleJsonLd = {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
       <main>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }} />
         <article className="mx-auto max-w-4xl px-6 py-20 lg:py-24">
           <Link href="/insights" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]">
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
           <header className="mt-10 border-b border-white/10 pb-10">
             <div className="flex flex-wrap items-center gap-3 text-sm">
@@ -86,6 +84,7 @@ export default function ArticlePage() {
             <p>這或許就是 BIM 發展至今，始終難以在施工現場全面普及的根本原因。</p>
             <p><strong className="font-semibold text-white/90">Digitize the workflow, not just the building.</strong></p>
           </div>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

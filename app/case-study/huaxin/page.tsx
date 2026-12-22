@@ -1,101 +1,13 @@
-import Navbar from "../../components/Navbar";
+import { ProjectIntro } from "../../components/Projects";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowLeft,
-  ArrowRight,
-  MapPin,
-  Building2,
-  Layers3,
-  Award,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function HuaxinCaseStudy() {
   return (
     <>
-      <Navbar />
-      <main className="bg-[#0f2328] text-white">
-
-      {/* ================= HERO ================= */}
-
-      <section className="relative h-screen min-h-[780px] overflow-hidden">
-
-        <Image
-          src="/projects/Huaxin/case2-cover.jpg"
-          alt="Huaxin Offshore Wind Cable Factory"
-          fill
-          priority
-          className="object-cover"
-        />
-
-        {/* overlay */}
-
-        <div className="absolute inset-0 bg-[#0f2328]/55" />
-
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0f2328]/70 via-[#0f2328]/30 to-transparent" />
-
-        <div className="relative z-10 flex h-full items-center">
-
-          <div className="mx-auto w-full max-w-7xl px-8">
-
-            <Link
-              href="/case-study"
-              className="mb-10 inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3 text-white transition hover:border-[#fbec96] hover:text-[#fbec96]"
-            >
-              <ArrowLeft size={18} />
-              回到案例實績
-            </Link>
-
-            <p className="mb-6 tracking-[0.4em] text-[#fbec96] text-lg">
-              CASE STUDY
-            </p>
-
-            <h1 className="max-w-6xl text-6xl font-bold leading-tight md:text-8xl">
-              華新能源
-              <br />
-              離岸風電海底電纜廠
-            </h1>
-
-            <p className="mt-8 text-3xl text-white/90">
-              Kaohsiung, Taiwan
-            </p>
-
-            <div className="mt-12 flex flex-wrap gap-5">
-
-              <div className="rounded-2xl border border-white/20 bg-white/8 px-8 py-5 backdrop-blur">
-                <div className="flex items-center gap-3">
-                  <Building2 size={20} />
-                  <span className="text-2xl font-semibold">
-                    Circular Foundation
-                  </span>
-                </div>
-              </div>
-
-              <div className="rounded-2xl border border-white/20 bg-white/8 px-8 py-5 backdrop-blur">
-                <div className="flex items-center gap-3">
-                  <Layers3 size={20} />
-                  <span className="text-2xl font-semibold">
-                    3200+ Anchor Points
-                  </span>
-                </div>
-              </div>
-
-              <div className="rounded-2xl border border-white/20 bg-white/8 px-8 py-5 backdrop-blur">
-                <div className="flex items-center gap-3">
-                  <Award size={20} />
-                  <span className="text-2xl font-semibold">
-                    Precision Positioning
-                  </span>
-                </div>
-              </div>
-
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
+      <main className="dd-case">
+        <ProjectIntro slug="huaxin" />
 
       {/* ================= SUMMARY ================= */}
 
@@ -107,12 +19,8 @@ export default function HuaxinCaseStudy() {
 
             <div>
 
-              <p className="tracking-[0.35em] text-[#fbec96]">
-                PROJECT
-              </p>
-
               <h2 className="mt-4 text-4xl font-bold">
-                Summary
+                工程概況
               </h2>
 
             </div>
@@ -145,12 +53,8 @@ export default function HuaxinCaseStudy() {
         <div className="mx-auto max-w-7xl px-8">
 
           <div className="mb-12">
-            <p className="tracking-[0.35em] text-[#fbec96]">
-              PROJECT CHALLENGE
-            </p>
-
             <h2 className="mt-4 text-5xl font-bold">
-              Challenge
+              現場挑戰
             </h2>
 
             <p className="mt-4 text-white/60 text-xl">
@@ -182,12 +86,8 @@ export default function HuaxinCaseStudy() {
 
           <div className="mb-12">
 
-            <p className="tracking-[0.35em] text-[#fbec96]">
-              SFS SOLUTION
-            </p>
-
             <h2 className="mt-4 text-5xl font-bold">
-              Solution
+              SFS 解決方案
             </h2>
 
             <p className="mt-4 text-white/60 text-xl">
@@ -227,7 +127,7 @@ export default function HuaxinCaseStudy() {
               <div className="rounded-2xl border border-[#fbec96]/30 bg-[#15353d]/60 p-8">
 
                 <h3 className="mb-5 text-2xl font-semibold text-[#fbec96]">
-                  SFS Advantages
+                  SFS 的應用優勢
                 </h3>
 
                 <ul className="space-y-4 text-lg text-white/80">
@@ -260,12 +160,8 @@ export default function HuaxinCaseStudy() {
 
           <div className="mb-12">
 
-            <p className="tracking-[0.35em] text-[#fbec96]">
-              CONSTRUCTION
-            </p>
-
             <h2 className="mt-4 text-5xl font-bold">
-              Construction Process
+              施工過程
             </h2>
 
             <p className="mt-4 text-white/60 text-xl">
@@ -294,12 +190,8 @@ export default function HuaxinCaseStudy() {
 
           <div className="mb-12">
 
-            <p className="tracking-[0.35em] text-[#fbec96]">
-              FINAL RESULT
-            </p>
-
             <h2 className="mt-4 text-5xl font-bold">
-              Final Quality & Results
+              成果與品質
             </h2>
 
             <p className="mt-4 text-white/60 text-xl">
@@ -326,12 +218,8 @@ export default function HuaxinCaseStudy() {
 
           <div className="text-center">
 
-            <p className="tracking-[0.35em] text-[#fbec96]">
-              PROJECT HIGHLIGHTS
-            </p>
-
             <h2 className="mt-4 text-5xl font-bold">
-              Key Achievements
+              工程重點
             </h2>
 
           </div>
@@ -345,7 +233,7 @@ export default function HuaxinCaseStudy() {
               </div>
 
               <p className="mt-4 text-lg text-white/70">
-                Precision Positioning Points
+                精密定位點
               </p>
 
             </div>
@@ -357,7 +245,7 @@ export default function HuaxinCaseStudy() {
               </div>
 
               <p className="mt-4 text-lg text-white/70">
-                Circular Foundation
+                圓形設備基礎
               </p>
 
             </div>
@@ -415,7 +303,7 @@ export default function HuaxinCaseStudy() {
 
             <Link
               href="/case-study"
-              className="inline-flex items-center gap-3 rounded-full border border-[#fbec96] px-8 py-4 text-lg font-medium text-[#fbec96] transition hover:bg-[#fbec96] hover:text-[#15353d]"
+              className="dd-btn"
             >
               Back to Case Studies
               <ArrowRight size={20} />

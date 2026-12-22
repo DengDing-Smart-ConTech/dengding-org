@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowLeft } from "lucide-react";
-import Navbar from "../../components/Navbar";
 
 const title = "李飛飛與 ImageNet：莫忘初心";
 const description =
@@ -65,7 +64,6 @@ function SourceNote({ children }: { children: ReactNode }) {
 export default function ArticlePage() {
   return (
     <div className="min-h-screen bg-[#0b171a] text-white">
-      <Navbar />
 
       <main>
         <script
@@ -78,7 +76,7 @@ export default function ArticlePage() {
             href="/insights"
             className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-[#fbec96]"
           >
-            <ArrowLeft size={16} /> 回到洞察 Insights
+            <ArrowLeft size={16} /> 回到產業洞察
           </Link>
 
           <header className="mt-10 border-b border-white/10 pb-10">
@@ -198,6 +196,7 @@ export default function ArticlePage() {
             </div>
             <p className="mt-5 text-xs text-white/55">照片均為作者拍攝。</p>
           </section>
+          <Link href="/insights" className="dd-text mt-9"><ArrowLeft size={18} aria-hidden /> 回到產業洞察</Link>
         </article>
       </main>
     </div>

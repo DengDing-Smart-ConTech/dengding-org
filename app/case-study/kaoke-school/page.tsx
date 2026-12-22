@@ -1,90 +1,20 @@
-import Navbar from "../../components/Navbar";
+import { ProjectIntro } from "../../components/Projects";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowLeft,
-  Building2,
-  MapPin,
-  School,
-  Layers3,
-  HardHat,
-  Ruler,
-} from "lucide-react";
-
-const facts = [
-  { icon: MapPin, label: "高雄市橋頭區" },
-  { icon: School, label: "公共工程・學校" },
-  { icon: Building2, label: "4F 校舍" },
-  { icon: HardHat, label: "施工中 Ongoing" },
-];
+import { Layers3, Ruler } from "lucide-react";
 
 export default function KaokeSchoolCaseStudy() {
   return (
     <>
-      <Navbar />
 
-      <main className="bg-[#0f2328] text-white">
-        {/* ================= HERO ================= */}
-        <section className="relative min-h-[820px] overflow-hidden">
-          <Image
-            src="/projects/kaoke-school/case3-cover.jpg"
-            alt="高科實校建築設計模擬圖"
-            fill
-            priority
-            className="object-cover"
-          />
-
-          <div className="absolute inset-0 bg-[#0f2328]/58" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0f2328]/90 via-[#0f2328]/55 to-[#0f2328]/20" />
-
-          <div className="relative z-10 mx-auto flex min-h-[820px] max-w-7xl flex-col justify-center px-8 pt-28">
-            <Link
-              href="/case-study"
-              className="mb-12 inline-flex w-fit items-center gap-2 rounded-full border border-white/25 bg-black/10 px-6 py-3 text-white/85 backdrop-blur transition hover:border-[#fbec96] hover:text-[#fbec96]"
-            >
-              <ArrowLeft size={18} />
-              回到案例實績
-            </Link>
-
-            <div className="flex flex-wrap items-center gap-4">
-              <p className="tracking-[0.4em] text-[#fbec96]">CASE STUDY 03</p>
-              <span className="rounded-full border border-[#fbec96]/45 bg-[#fbec96]/10 px-4 py-2 text-sm font-semibold tracking-[0.18em] text-[#fbec96]">
-                ONGOING
-              </span>
-            </div>
-
-            <h1 className="mt-7 max-w-5xl text-6xl font-bold leading-tight md:text-8xl">
-              高科實校
-            </h1>
-
-            <p className="mt-7 max-w-4xl text-2xl leading-relaxed text-white/80 md:text-3xl">
-              國高中校舍全系統鋼模規劃與施工
-            </p>
-
-            <div className="mt-12 flex flex-wrap gap-4">
-              {facts.map((fact) => (
-                <div
-                  key={fact.label}
-                  className="inline-flex items-center gap-3 rounded-2xl border border-white/20 bg-white/10 px-6 py-4 text-lg backdrop-blur"
-                >
-                  <fact.icon size={20} className="text-[#fbec96]" />
-                  <span>{fact.label}</span>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-10 inline-flex w-fit rounded-full border border-white/20 bg-black/20 px-5 py-2 text-sm text-white/65 backdrop-blur">
-              Hero image: BIM / design visualization
-            </div>
-          </div>
-        </section>
+      <main className="dd-case">
+        <ProjectIntro slug="kaoke-school" />
 
         {/* ================= OVERVIEW ================= */}
         <section className="border-y border-white/10 bg-[#152d32]">
           <div className="mx-auto max-w-7xl px-8 py-28">
             <div className="grid gap-16 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
               <div>
-                <p className="tracking-[0.35em] text-[#fbec96]">PROJECT OVERVIEW</p>
                 <h2 className="mt-6 text-5xl font-bold leading-tight">
                   從校舍整體規劃，導入全系統鋼模施工
                 </h2>
@@ -123,7 +53,6 @@ export default function KaokeSchoolCaseStudy() {
         {/* ================= BIM PLANNING ================= */}
         <section className="mx-auto max-w-7xl px-8 py-28">
           <div className="mb-14 max-w-4xl">
-            <p className="tracking-[0.35em] text-[#fbec96]">SYSTEM PLANNING</p>
             <h2 className="mt-5 text-5xl font-bold">BIM 整合與鋼模配置</h2>
             <p className="mt-7 text-xl leading-9 text-white/65">
               施工前依校舍建築模型進行系統鋼模配置與施工介面整合，
@@ -165,7 +94,6 @@ export default function KaokeSchoolCaseStudy() {
           <div className="mx-auto max-w-7xl px-8 py-28">
             <div className="grid gap-10 lg:grid-cols-3">
               <div className="lg:col-span-1">
-                <p className="tracking-[0.35em] text-[#fbec96]">SFS APPROACH</p>
                 <h2 className="mt-5 text-5xl font-bold leading-tight">無木模收邊</h2>
               </div>
 
@@ -212,7 +140,6 @@ export default function KaokeSchoolCaseStudy() {
             </div>
 
             <div>
-              <p className="tracking-[0.35em] text-[#fbec96]">CONSTRUCTION</p>
               <h2 className="mt-5 text-5xl font-bold leading-tight">鋼模系統進場施工</h2>
               <div className="mt-8 h-[2px] w-24 bg-[#fbec96]" />
               <p className="mt-10 text-2xl leading-relaxed text-white/72">
@@ -259,7 +186,6 @@ export default function KaokeSchoolCaseStudy() {
         {/* ================= STATUS ================= */}
         <section className="border-y border-white/10 bg-[#142b30]">
           <div className="mx-auto max-w-7xl px-8 py-28">
-            <p className="tracking-[0.35em] text-[#fbec96]">PROJECT STATUS</p>
             <h2 className="mt-6 text-5xl font-bold">施工持續進行中</h2>
 
             <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -289,7 +215,7 @@ export default function KaokeSchoolCaseStudy() {
         <section className="py-28 text-center">
           <Link
             href="/case-study"
-            className="inline-flex rounded-full border border-[#fbec96] px-10 py-5 text-lg text-[#fbec96] transition hover:bg-[#fbec96] hover:text-[#1D363C]"
+            className="dd-btn"
           >
             ← 返回案例列表
           </Link>
